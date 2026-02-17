@@ -3,9 +3,6 @@ import customtkinter
 from customtkinter import filedialog
 from PIL import Image
 
-import os
-import re
-
 def select_file():
 
     global path
